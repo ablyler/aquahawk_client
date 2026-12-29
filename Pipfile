@@ -6,7 +6,7 @@ name = "pypi"
 [packages]
 aiohttp = "*"
 dataclasses-json = "*"
-pytz = "*"
+yarl = "*"
 
 [dev-packages]
 pytest = "*"
