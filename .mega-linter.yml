@@ -15,15 +15,15 @@ DISABLE:
   - REPOSITORY
   - SPELL
 DISABLE_LINTERS:
-  - MAKEFILE_CHECKMAKE
   - PYTHON_PYLINT
 PLUGINS:
-  - https://raw.githubusercontent.com/cdzombak/mega-linter-plugin-dockerfilelint/main/mega-linter-plugin-dockerfilelint/dockerfilelint.megalinter-descriptor.yml
+  - https://raw.githubusercontent.com/cdzombak/mega-linter-plugin-dockerfilelint/2ab5d72050637cb35cba77b2bd851ce16b5bb1ef/mega-linter-plugin-dockerfilelint/dockerfilelint.megalinter-descriptor.yml
 
 MARKDOWN_MARKDOWNLINT_ARGUMENTS: "--disable MD013"
 JSON_JSONLINT_FILTER_REGEX_EXCLUDE: '(\.devcontainer\/devcontainer\.json|\.vscode\/launch\.json)'
 PYTHON_FILTER_REGEX_EXCLUDE: '(\.venv|test_.*\.py)'
 ACTION_ACTIONLINT_ARGUMENTS: '-shellcheck=""'
+ACTION_ZIZMOR_ARGUMENTS: "--offline"
 
 VALIDATE_ALL_CODEBASE: true
 SHOW_ELAPSED_TIME: false

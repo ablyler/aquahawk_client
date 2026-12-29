@@ -6,7 +6,6 @@ import urllib.parse
 from typing import Dict, Optional
 
 import aiohttp
-import pytz
 from yarl import URL
 
 from .types import Interval, Usage
@@ -127,7 +126,7 @@ class AquaHawkClient:
             aquahawk_types.Usage: The water usage for the current day.
 
         """
-        now = datetime.datetime.now(tz=pytz.timezone("UTC"))
+        now = datetime.datetime.now(tz=datetime.timezone.utc)
         startTime = now - datetime.timedelta(days=1)
         endTime = now
 
